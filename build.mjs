@@ -22,6 +22,7 @@ const ETHOS = "https://agents.ethoslife.com/invite/bfaa5";
 // Newest first. Add each new issue to the top of this list.
 // Issues hosted on this site live in assets/newsletters/.
 const NEWSLETTERS = [
+  ["November", "2026", "assets/newsletters/kiaros-newsletter-2026-11.pdf"],
   ["October", "2026", "assets/newsletters/kiaros-newsletter-2026-10.pdf"],
   ["September", "2026", "assets/newsletters/kiaros-newsletter-2026-09.pdf"],
   ["August", "2026", "assets/newsletters/kiaros-newsletter-2026-08.pdf"],
@@ -37,17 +38,18 @@ const NEWSLETTERS = [
 
 // The issue featured on the Insights page, with a download button.
 const LATEST = {
-  month: "October",
+  month: "November",
   year: "2026",
-  pdf: "assets/newsletters/kiaros-newsletter-2026-10.pdf",
+  pdf: "assets/newsletters/kiaros-newsletter-2026-11.pdf",
   topics: [
-    "Macro overview: AI, oil flows through the Strait of Hormuz, and falling consumer sentiment",
-    "Equities endure volatility as AI stocks lead the S&amp;P 500",
-    "The Fed leans toward more rate hikes",
-    "Wages are not keeping up with inflation",
-    "Gasoline prices aren&rsquo;t as bad as they appear",
-    "Home price cuts on the rise",
-    "U.S. refineries running at nearly full capacity",
+    "Macro overview: AI, data centers, and rising electricity costs",
+    "Volatility hinders momentum as investors rotate toward value stocks",
+    "What will steer the direction of interest rates",
+    "Saudi oil production drops nearly 50%, leaving OPEC in question",
+    "How record household incomes in 2025 varied by state",
+    "Social Security benefits rise 3.6% in 2027",
+    "The largest foreign holders of U.S. Treasuries",
+    "Average fuel economy by vehicle",
   ],
 };
 
